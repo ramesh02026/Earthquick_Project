@@ -1,1 +1,1 @@
-# Earthquick_Project
+# Earthquake_Project
